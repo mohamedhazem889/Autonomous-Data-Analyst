@@ -47,8 +47,8 @@ flowchart TD
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/autonomous-data-analyst.git
-cd autonomous-data-analyst
+git clone https://github.com/mohamedhazem889/Autonomous-Data-Analyst.git
+cd Autonomous-Data-Analyst
 ```
 
 ### 2. Set up the backend (Windows PowerShell)
