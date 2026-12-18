@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+openpyxl
+duckdb
+sqlglot
+plotly
+langgraph
+langchain-groq
+python-dotenv
+pydantic
